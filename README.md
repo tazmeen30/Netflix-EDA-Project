@@ -129,7 +129,7 @@ This finding demonstrated the importance of continuous data validation throughou
 
 ## Google Colab Notebook
 
-[Open Notebook in Google Colab](YOUR_COLAB_LINK)
+[Open Notebook in Google Colab](https://colab.research.google.com/drive/1TxZIlib2UBP5izuveHZ-aq3g1KeDOT7H?usp=sharing)
 
 ## Limitations
 
